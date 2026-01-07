@@ -1,0 +1,27 @@
+"""
+initial name changes
+
+urls
+password/ -> settings/password/
+profile/ -> settings/profile
+added home/
+
+url names
+'home' became 'welcome'
+password -> password_update
+profile -> profile_update
+added new 'home'
+
+home.html -> welcome.html
+password.html -> password_update.html
+profile.html -> profile_update.html
+added new home.html
+
+home_view -> welcome_view.py
+password_view -> password_update_view.py
+profile_view -> profile_update_view.py
+added new home_view
+
+passwordView -> PasswordUpdateView
+
+"""

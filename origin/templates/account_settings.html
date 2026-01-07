@@ -1,0 +1,24 @@
+{% extends 'base_content.html' %}
+{% block content %}
+<div class="container">
+  <div class="row pb-2">
+    <div class="col-12">
+      <h1>Account Settings</h1>
+    </div>
+  </div>
+  <div class="row pb-1">
+    <div class="col-12">
+      <a href="{% url 'password_update' %}" class="btn btn-lg btn-secondary">
+        Change password
+      </a>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-12">
+      <a href="{% url 'profile_update' %}" class="btn btn-lg btn-secondary">
+        Update profile
+      </a>
+    </div>
+  </div>
+</div>
+{% endblock %}
